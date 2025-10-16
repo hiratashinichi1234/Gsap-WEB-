@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Showcase – GSAP Edition</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Interactive Showcase</h1>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <main class="gallery">
+    <div class="card" data-bg="#FFB6B9" data-title="Project A" data-desc="ネオモルフィズムUIを活かしたミニサイト。">
+      <img src="https://picsum.photos/id/1015/300/200" alt="Project A" />
+      <h2>Project A</h2>
+    </div>
+    <div class="card" data-bg="#A8E6CF" data-title="Project B" data-desc="JavaScriptで動くインタラクティブデザイン。">
+      <img src="https://picsum.photos/id/1016/300/200" alt="Project B" />
+      <h2>Project B</h2>
+    </div>
+    <div class="card" data-bg="#FFD3B6" data-title="Project C" data-desc="アニメーションを駆使したビジュアルLP。">
+      <img src="https://picsum.photos/id/1018/300/200" alt="Project C" />
+      <h2>Project C</h2>
+    </div>
+    <div class="card" data-bg="#DCEDC1" data-title="Project D" data-desc="モバイル向けに最適化されたポートフォリオ。">
+      <img src="https://picsum.photos/id/1019/300/200" alt="Project D" />
+      <h2>Project D</h2>
+    </div>
+    <div class="card" data-bg="#FFAAA5" data-title="Project E" data-desc="スクロールで展開するストーリーサイト。">
+      <img src="https://picsum.photos/id/1020/300/200" alt="Project E" />
+      <h2>Project E</h2>
+    </div>
+    <div class="card" data-bg="#DCE2F0" data-title="Project F" data-desc="GSAPを使用したUIアニメーション集。">
+      <img src="https://picsum.photos/id/1021/300/200" alt="Project F" />
+      <h2>Project F</h2>
+    </div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-modal">&times;</span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
